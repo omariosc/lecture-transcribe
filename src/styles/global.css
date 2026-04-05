@@ -1,0 +1,30 @@
+:root {
+  --bg: #0a0a0a;
+  --bg-panel: #141414;
+  --bg-elevated: #1e1e1e;
+  --border: #2a2a2a;
+  --text: #e0e0e0;
+  --text-secondary: #888;
+  --text-muted: #555;
+  --accent: #FF0000;
+  --accent-hover: #dd0000;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+input, select, button { font-family: inherit; }
+
+button { cursor: pointer; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
