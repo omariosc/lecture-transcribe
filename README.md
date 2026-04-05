@@ -6,7 +6,11 @@ Paste a YouTube URL or drop an audio file, get timestamped Arabic transcription 
 
 ![Main UI](docs/screenshots/main-ui.png)
 
-![Processing](docs/screenshots/processing.png)
+![Transcription in progress](docs/screenshots/transcription.png)
+
+![Arabic Keyboard](docs/screenshots/keyboard.png)
+
+![Preferences](docs/screenshots/preferences.png)
 
 ## Features
 
