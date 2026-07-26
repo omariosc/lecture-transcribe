@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: >-
+  lecture-transcribe: Arabic lecture transcription, translation and video generation
+message: 'If you use this work, please cite it as below.'
+type: software
+authors:
+  - given-names: Omar
+    family-names: Choudhry
+    affiliation: School of Computing, University of Leeds
+    website: 'https://omarchoudhry.co.uk'
+repository-code: 'https://github.com/omariosc/lecture-transcribe'
+url: 'https://github.com/omariosc/lecture-transcribe'
+abstract: >-
+  A pipeline for making Arabic lectures accessible to English speakers: Whisper transcribes the audio, Claude translates and cleans the transcript, and the tool generates subtitled video from the result.
+keywords:
+  - transcription
+  - translation
+  - whisper
+  - arabic
+  - speech-to-text
+  - subtitles
+license: MIT

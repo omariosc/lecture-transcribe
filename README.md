@@ -2,6 +2,11 @@
 
 Arabic lecture transcription, translation, and video generation tool.
 
+![Pipeline](https://img.shields.io/badge/Pipeline-Whisper%20-->%20Claude%20-->%20video-1f4e79?style=flat-square)
+![Languages](https://img.shields.io/badge/Languages-Arabic%20-->%20English-0057B8?style=flat-square)
+![Built with](https://img.shields.io/badge/Built%20with-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+[![Licence](https://img.shields.io/badge/Licence-MIT-green?style=flat-square)](LICENSE)
+
 Paste a YouTube URL or drop an audio file, get timestamped Arabic transcription with English translation, edit the results, and export as text or subtitle video.
 
 ![Main UI](docs/screenshots/main-ui.png)
